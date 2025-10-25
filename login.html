@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+<body>
+    <form action=" " method="get">
+        <fieldset>
+            <legend>Login</legend>
+            <label for="user">User Name <span style="color: red;">*</span></label>
+            <input type="text" placeholder="enter user name" id="user" name="username" required>
+            <br>
+            <br>
+            <label for="pass">Password</label>
+            <input type="password" placeholder="enter password" id="pass" name="pass" required pattern="[a-z,A-Z,]{3,10}">
+            <br>
+            <br>
+            <label for="email">email</label>
+            <input type="email" id="email" name="email">
+            <br>
+            <br>
+            <label for="num">number</label>
+            <input type="number" name="num" id="num">
+            <br>
+            <br>
+            <label for="tel">Telephone No.</label>
+            <select name="select" id="select">
+                <option value="+91">+91</option>
+                <option value="+1">+1</option>
+                <option value="+123">+123</option>
+            </select>
+            <input type="tel" name="tel" id="tel" minlength="10" maxlength="10">
+            <br>
+            <br>
+            <label for="gender"></label>
+            
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female
+            <br>
+            <br>
+            <label for="check">human</label>
+            <input type="checkbox" name="check" id="check">
+            <br>
+            <br>
+            <label for="color">choose color</label>
+            <input type="color" name="color" id="color">
+            <br>
+            <br>
+            <label for="file">upload file</label>
+            <input type="file" name="file" id="file">
+            <br>
+            <br>
+            <label for="date">date</label>
+            <input type="date" name="date" id="date">
+            <br>
+            <br>
+            <label for="date&time">date and time</label>
+            <input type="datetime-local" name="date&time" id="date&time">
+            <br>
+            <br>
+            <label for="url">enter url</label>
+            <input type="url" name="url" id="url">
+            <br>
+            <br>
+            <label for="textarea">Feedback</label>
+            <textarea name="textarea" id="textarea" cols="50" rows="10"></textarea>
+            <br>
+            <br>
+
+            <button type="submit">Submit</button>
+            
+            <button type="reset">cancel</button>
+        </fieldset>
+    </form>
+</body>
+</html>
